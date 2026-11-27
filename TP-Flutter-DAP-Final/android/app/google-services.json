@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "371093851304",
+    "project_id": "app-peliculas-dap",
+    "storage_bucket": "app-peliculas-dap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371093851304:android:e4fc776634ab2bdec8869d",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv1OrEkHtzPnx9u0Pl3bI_yv09Nlkhwng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

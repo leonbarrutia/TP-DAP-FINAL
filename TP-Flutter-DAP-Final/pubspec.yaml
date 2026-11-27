@@ -1,0 +1,28 @@
+name: myapp
+description: "Catalogo de peliculas con Firebase y Supabase."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.9.0
+
+
+dependencies:
+  cloud_firestore: ^5.6.0
+  firebase_auth: ^5.5.0
+  firebase_core: ^3.12.0
+  flutter:
+    sdk: flutter
+  flutter_riverpod: any
+  go_router: any
+  image_picker: any
+  supabase_flutter: any
+  uuid: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
